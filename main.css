@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+}
+
+.container {
+    max-width: 100%;
+    width: 85%;
+    margin: 0 auto;
+}
+
+.header {
+    width: 1540px;
+}
+
+.header-nav {
+    padding: 22px 50px;
+    display: flex;
+    align-items: center;
+    background-color: #F3D7B7;
+    justify-content: space-between;
+}
+
+.header-list {
+    display: flex;
+    gap: 40px;
+}
+
+ul li {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+ul li:hover {
+    color: #a2835f;
+    cursor: pointer;
+}
+
+.kot {
+    font-weight: 700;
+    font-size: 14px;
+}
+.kot:hover {
+    color: #a2835f;
+    cursor: pointer;
+}
+
+.main-left {
+    width: 447px;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 47px;
+}
+
+.main-title {
+    font-size: 64px;
+    font-weight: 700;
+}
+
+.par {
+    line-height: 24px;
+}
+
+.main-btn {
+    border: none;
+    background-color: #0A775F;
+    padding: 16px 0;
+    color: #fff;
+    border-radius: 100px;
+    width: 193px;
+}
+
+.top {
+    display: flex;
+    padding-top: 150px;
+    justify-content: space-between;
+    position: relative;
+    background-color: #F3D7B7;
+}
+
+.olen {
+    position: relative;
+    bottom: 550px;
+    left: 100px;
+    z-index: 1;
+}
+
+.coffee {
+    position: relative;
+    top: 50px;
+}
+
+.A {
+    width: 454px;
+}
+
+.A1 {
+    font-weight: 500;
+    font-size: 48px;
+}
+
+.A2 {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 34px;
+    color: #333333;
+    width: 390px;
+}
+
+.A3 {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 34px;
+    color: #333333;
+    width: 400px;
+}
+
+
+.our {
+    color: black;
+    font-size: 50px;
+    font-weight: 700;
+    padding: 180px 543px;
+}
+
+.cofe1 {
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    padding-left: 50px;
+}
+
+a {
+    color: black;
+}
+
+.cofe2 {
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding-left: 200px;
+}
+
+.cofe3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding-left: 200px;
+    padding-bottom: 90px;
+}
+
+.header-nav1 {
+    padding: 69px 50px;
+    display: flex;
+    align-items: center;
+    background-color: #F3D7B7;
+    justify-content: space-between;
+}
+
+.footer-list {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.olen1 {
+    position: relative;
+    bottom: 250px;
+    left: 60px;
+    z-index: 1;
+}
+
+.coffee1 {
+    position: relative;
+    top: 40px;
+    right: 54px;
+}
+
+.top1 {
+    display: flex;
+    padding-top: 150px;
+    justify-content: space-between;
+    position: relative;
+    background-color: #F3D7B7;
+    padding-bottom: 147px;
+}
+.cup{
+    padding-top: 160px;
+    padding-left: 55px;
+}
+.our1 {
+    color: black;
+    font-size: 50px;
+    font-weight: 700;
+    width: 600px;
+    padding-bottom: 64px;
+}
+.built{
+    width: 646px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+}
+.cup1{
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    padding-right: 100px;
+}
+.q1{
+    padding-top: 120px;
+    padding-left: 300px;
+}
+.about{
+    background-color: #C99B67;
+    margin-top: 216px;
+    display: flex;
+    justify-content: space-between;
+}
+.x1{
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 50px;
+    font-weight: 700;
+    width: 397px;
+    padding-left: 50px;
+    padding-top: 109px;
+}
+.x2{
+    color: #fff;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    width: 639px;
+    padding-top: 28px;
+    padding-left: 59px;
+    padding-bottom: 105px;
+}
+.main-title1 {
+    font-size: 64px;
+    font-weight: 700;
+    padding-bottom: 75px;
+}
+.main-left1 {
+    width: 447px;
+    padding-left: 50px;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 47px;
+}
+.last{
+    position: relative;
+    right: 54px;
+    bottom: 150px;
+}
